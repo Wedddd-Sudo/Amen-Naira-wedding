@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Amen and Naira//Wedding//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:amen-naira-20270105@wedding.local
+DTSTAMP:20261226T000000Z
+DTSTART:20270105T160000Z
+DTEND:20270105T190000Z
+SUMMARY:Amen & Naira Wedding
+LOCATION:Mohamed Ali Hall\, Salah El-Din Citadel\, Al Abageyah\, El Khalifa
+ \, Cairo Governorate 4252360\, Egypt
+DESCRIPTION:Wedding celebration from 6 to 9 PM Cairo time.
+URL:https://www.google.com/maps/dir/?api=1&destination=Mohamed%20Ali%20Hall
+ %2C%20Salah%20El-Din%20Citadel%2C%20Al%20Abageyah%2C%20El%20Khalifa%2C%20C
+ airo%20Governorate%204252360%2C%20Egypt
+END:VEVENT
+END:VCALENDAR
